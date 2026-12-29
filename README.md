@@ -24,7 +24,7 @@ Noevim config rewritten for 0.12. Thoroughly documented and well organized to pr
 
 ### Navigation
 - [arrow.nvim](https://github.com/otavioschwanck/arrow.nvim) - Mark project files 
-- [fff](https://github.com/dmtrKovalenko/fff) - Fuzzy file finder
+- [fzf-lua](https://github.com/ibhagwan/fzf-lua) - Fuzzy file finder
 - [nvim-tree](https://github.com/nvim-tree/nvim-tree.lua) - File explorer
 
 ### Note taking
